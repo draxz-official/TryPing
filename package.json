@@ -1,0 +1,35 @@
+{
+  "name": "tryping",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TryPing: private peer-to-peer rooms for chat, files and calls.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "bun scripts/dev.ts",
+    "build": "bun scripts/build.ts",
+    "typecheck": "tsc --noEmit -p .",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "test": "bun test src scripts",
+    "test:e2e": "bun run build && playwright test",
+    "check-size": "bun scripts/check-size.ts"
+  },
+  "dependencies": {
+    "@noble/curves": "2.4.0",
+    "@noble/hashes": "2.4.0",
+    "@preact/signals": "2.11.4",
+    "@sapphi-red/web-noise-suppressor": "0.4.2",
+    "jsqr": "1.4.0",
+    "llm-connect": "3.0.7",
+    "pqbox": "1.4.0",
+    "preact": "11.2.0",
+    "uqr": "0.1.3"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.9",
+    "@playwright/test": "1.65.1",
+    "@types/bun": "1.4.2",
+    "typescript": "7.0.2"
+  }
+}
